@@ -1,0 +1,11 @@
+test_disables_motion_on_app_frame_controls_and_generated_content (test_theme.ThemeTests.test_disables_motion_on_app_frame_controls_and_generated_content) ... ok
+test_keeps_codemirror_in_charge_of_cursor_visibility (test_theme.ThemeTests.test_keeps_codemirror_in_charge_of_cursor_visibility) ... ok
+test_only_light_mode_applies_theme_styles (test_theme.ThemeTests.test_only_light_mode_applies_theme_styles) ... ok
+test_preserves_reading_and_keyboard_affordances (test_theme.ThemeTests.test_preserves_reading_and_keyboard_affordances) ... ok
+test_release_files_and_manifest (test_theme.ThemeTests.test_release_files_and_manifest) ... ok
+test_uses_a_monochrome_palette_for_code_status_and_canvas (test_theme.ThemeTests.test_uses_a_monochrome_palette_for_code_status_and_canvas) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.055s
+
+OK

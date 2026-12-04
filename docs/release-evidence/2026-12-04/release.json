@@ -1,0 +1,14 @@
+{
+  "name": "E Ink Reader",
+  "version": "3.2.2",
+  "repository": "tutivsoft-com/obsidian-theme-e-ink-reader",
+  "checks": "python -B -m unittest discover -s tests -v",
+  "result": "Passed",
+  "asset_sha256": {
+    "manifest.json": "b5634cb4708b8e179a548866891370beb48698553f676a6066110e93fa3c4234",
+    "theme.css": "29297b58e1a268d6c2932b41d0dd0132321bb2e99460da1d58cdac77e2a3c8e1"
+  },
+  "checked_at": "2026-12-04T17:26:36.675506+00:00",
+  "community": "Publication pending",
+  "acceptance_scope": "Local stylesheet and source tests. Existing dated desktop evidence is retained. No new physical mobile or e-ink check."
+}
