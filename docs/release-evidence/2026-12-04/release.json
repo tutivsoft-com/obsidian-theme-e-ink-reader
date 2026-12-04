@@ -5,10 +5,64 @@
   "checks": "python -B -m unittest discover -s tests -v",
   "result": "Passed",
   "asset_sha256": {
-    "manifest.json": "b5634cb4708b8e179a548866891370beb48698553f676a6066110e93fa3c4234",
+    "manifest.json": "5cdd5e6dfdf89f66a0a6b20e403839b2c5f0d667f78a64c9fd1983382c07e113",
     "theme.css": "29297b58e1a268d6c2932b41d0dd0132321bb2e99460da1d58cdac77e2a3c8e1"
   },
   "checked_at": "2026-12-04T17:26:36.675506+00:00",
   "community": "Publication pending",
-  "acceptance_scope": "Local stylesheet and source tests. Existing dated desktop evidence is retained. No new physical mobile or e-ink check."
+  "acceptance_scope": "Local stylesheet and source tests. Existing dated desktop evidence is retained. No new physical mobile or e-ink check.",
+  "preview": {
+    "kind": "theme",
+    "id": "e-ink-reader",
+    "sha": "3af085f7ff7284ef7a0399c31993915c4632d61b",
+    "ref": "3af085f7ff7284ef7a0399c31993915c4632d61b",
+    "status": "Completed",
+    "observedAt": "2026-12-04T17:36:15.934Z",
+    "findings": [
+      "Avoid !important warning. Existing monochrome and animation suppression rules are retained; local stylesheet tests passed. No physical e-ink test claimed."
+    ]
+  },
+  "github_release_url": "https://github.com/tutivsoft-com/obsidian-theme-e-ink-reader/releases/tag/3.2.2",
+  "public_tag": "3.2.2",
+  "public_candidate_commit": "3af085f7ff7284ef7a0399c31993915c4632d61b",
+  "github_published_at": "2026-12-04T17:39:34Z",
+  "downloaded_asset_sha256": {
+    "manifest.json": "5cdd5e6dfdf89f66a0a6b20e403839b2c5f0d667f78a64c9fd1983382c07e113",
+    "theme.css": "29297b58e1a268d6c2932b41d0dd0132321bb2e99460da1d58cdac77e2a3c8e1"
+  },
+  "downloaded_assets_verified": true,
+  "state": "Verified Obsidian Community Current release",
+  "asset_verified_at": "2026-12-04T17:39:40.474971+00:00",
+  "public_listing": {
+    "url": "https://community.obsidian.md/themes/e-ink-reader",
+    "version": "3.2.2",
+    "observed_at": "2026-12-04T17:54:16.691Z",
+    "screenshot_loaded": true,
+    "screenshot_dimensions": [
+      512,
+      288
+    ],
+    "obsidian_handoff_link_present": true
+  },
+  "description_correction": {
+    "change": "Removed stale planning-only wording. Report Print also names the shipped print stylesheet.",
+    "public_readback_at": "2026-12-04T17:58:20.708Z"
+  },
+  "final_audit": {
+    "kind": "theme",
+    "id": "e-ink-reader",
+    "version": "3.2.2",
+    "sha": "3af085f7ff7284ef7a0399c31993915c4632d61b",
+    "status": "Completed",
+    "currentVersion": "3.2.2",
+    "observedAt": "2026-12-04T17:47:59.392Z",
+    "findings": [
+      "Avoid !important"
+    ]
+  },
+  "finding_dispositions": {
+    "Avoid !important": "Existing monochrome, focus and animation suppression rules are retained. Stylesheet tests passed. No physical e-ink acceptance is claimed."
+  },
+  "community_url": "https://community.obsidian.md/account/themes/e-ink-reader",
+  "community_publication_confirmed": true
 }
