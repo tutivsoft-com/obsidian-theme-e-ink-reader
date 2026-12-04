@@ -8,6 +8,7 @@ import tinycss2
 
 
 ROOT = Path(__file__).resolve().parents[1]
+SOURCE_ROOT = ROOT / "next-release"
 MARKUP = """
 <body id="app" class="theme-{mode}">
   <main class="workspace-leaf-content">
@@ -39,7 +40,7 @@ MARKUP = """
 class ThemeTests(unittest.TestCase):
     def setUp(self):
         self.matcher = cssselect2.Matcher()
-        css = (ROOT / "theme.css").read_text(encoding="utf-8")
+        css = (SOURCE_ROOT / "theme.css").read_text(encoding="utf-8")
         for rule in tinycss2.parse_stylesheet(css, skip_comments=True, skip_whitespace=True):
             self.assertEqual(rule.type, "qualified-rule", str(rule))
             declarations = tinycss2.parse_declaration_list(
@@ -83,10 +84,10 @@ class ThemeTests(unittest.TestCase):
         ):
             with self.subTest(element=element, pseudo=pseudo):
                 styles = self.styles("light", element, pseudo)
-                self.assertEqual(styles.get("animation"), ("none", True))
-                self.assertEqual(styles.get("transition"), ("none", True))
-                self.assertEqual(styles.get("scroll-behavior"), ("auto", True))
-                self.assertEqual(styles.get("box-shadow"), ("none", True))
+                self.assertEqual(styles.get("animation"), ("none", False))
+                self.assertEqual(styles.get("transition"), ("none", False))
+                self.assertEqual(styles.get("scroll-behavior"), ("auto", False))
+                self.assertEqual(styles.get("box-shadow"), ("none", False))
 
     def test_keeps_codemirror_in_charge_of_cursor_visibility(self):
         styles = self.styles("light", "cursor")
@@ -126,7 +127,7 @@ class ThemeTests(unittest.TestCase):
             self.assertEqual(palette[variable][0], "#666666")
 
     def test_release_files_and_manifest(self):
-        manifest = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
+        manifest = json.loads((SOURCE_ROOT / "manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["name"], "E Ink Reader")
         self.assertTrue(manifest["author"])
         for field in ("version", "minAppVersion"):

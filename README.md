@@ -27,3 +27,7 @@ The tests parse the stylesheet and check the matching styles for sample editor, 
 
 See the [desktop verification and its ten screenshots](docs/qa/2026-11-24/README.md).
 See the [original design plan](PLAN.md). [MIT license](LICENSE).
+
+## Next source version
+
+Source version 3.2.3. Warning fixes and smoke checks use the next source [manifest](next-release/manifest.json) and [stylesheet](next-release/theme.css). The root installation files remain at published version 3.2.2. This next version is not published.

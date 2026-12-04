@@ -1,0 +1,12 @@
+{
+  "id": "e-ink-reader",
+  "name": "E Ink Reader",
+  "version": "3.2.3",
+  "published_version": "3.2.2",
+  "published": false,
+  "tests": 6,
+  "command": "python -B -m unittest discover -s tests -v",
+  "warning_patterns": 0,
+  "result": "Passed",
+  "checked_at": "2026-12-04T18:21:44.346114+00:00"
+}
