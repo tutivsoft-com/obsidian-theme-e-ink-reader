@@ -2,7 +2,7 @@
 
 A practical monochrome Obsidian theme for actual e-ink devices.
 
-The theme supports Light mode. See [manifest.json](manifest.json) for the source version and minimum Obsidian version. The preview was captured in Obsidian 1.15.1 on Windows.
+The theme supports Light mode. The [installation manifest](manifest.json) records the published version and minimum Obsidian version. The preview was captured in Obsidian 1.15.1 on Windows.
 
 The theme uses monochrome colours, disables CSS animations and transitions, and adds outlines to focused controls. Display ghosting and cursor behaviour have not been verified on physical e-ink hardware.
 
