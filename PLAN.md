@@ -44,8 +44,8 @@ Keep assets offline, respect font and third-party licences, and avoid required p
 
 Official references used for the plan:
 
-- [Build a theme](https://docs.obsidian.md/Themes/App%20themes/Build%20a%20theme)
-- [Submit a theme](https://docs.obsidian.md/Themes/App%20themes/Submit%20your%20theme)
+- [Build a theme](https://docs.obsidian.md/themes/build)
+- [Submit a theme](https://docs.obsidian.md/themes/app-themes/submit-theme)
 - [Developer policies](https://docs.obsidian.md/community-directory/developer-policies)
 
 ## Original acceptance checklist

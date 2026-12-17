@@ -1,5 +1,4 @@
-/* E Ink Reader 3.2.3. MIT. */
-/* E Ink Reader. MIT. */
+/* E Ink Reader 3.2.4. MIT. */
 
 body.theme-light {
   --background-primary: #ffffff;
@@ -77,6 +76,12 @@ body.theme-light .markdown-source-view.mod-cm6 .cm-contentContainer > .cm-conten
 body.theme-light :is(.workspace-leaf-content, .modal, .menu) :focus-visible {
   outline: 2px solid var(--text-accent);
   outline-offset: -2px;
+}
+
+/* An inset dark outline disappears against the accent fill. */
+body.theme-light :is(.workspace-leaf-content, .modal, .menu)
+  :is(button.mod-cta, input[type="checkbox"]:checked):focus-visible {
+  outline-offset: 2px;
 }
 
 body.theme-light :is(.markdown-rendered, .markdown-source-view) .list-bullet::after {

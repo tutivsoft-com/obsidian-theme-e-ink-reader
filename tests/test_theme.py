@@ -32,7 +32,10 @@ MARKUP = """
   <div id="active-file" class="nav-file-title is-active" />
   <div id="inactive-file" class="nav-file-title" />
   <div id="menu" class="menu"><button id="menu-button" data-keyboard-focus="" /></div>
-  <div id="modal" class="modal"><button id="modal-button" /></div>
+  <div id="modal" class="modal"><button id="modal-button" />
+    <button id="apply" class="mod-cta" data-keyboard-focus="" />
+    <input id="done" type="checkbox" checked="checked" data-keyboard-focus="" />
+    <input id="todo" type="checkbox" data-keyboard-focus="" /></div>
 </body>
 """
 
@@ -112,6 +115,13 @@ class ThemeTests(unittest.TestCase):
             self.assertEqual(
                 self.styles("light", element, "after")["background-color"][0], "var(--text-muted)"
             )
+
+    def test_focus_ring_clears_dark_control_fills(self):
+        for control in ("apply", "done"):
+            styles = self.styles("light", control)
+            self.assertEqual(styles["outline"][0], "2px solid var(--text-accent)")
+            self.assertEqual(styles["outline-offset"][0], "2px")
+        self.assertEqual(self.styles("light", "todo")["outline-offset"][0], "-2px")
 
     def test_uses_a_monochrome_palette_for_code_status_and_canvas(self):
         palette = self.styles("light", "app")
