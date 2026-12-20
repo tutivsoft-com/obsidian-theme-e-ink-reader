@@ -41,6 +41,32 @@ MARKUP = """
 
 
 class ThemeTests(unittest.TestCase):
+    def test_icon_contrast_in_both_packages(self):
+        def luminance(color):
+            self.assertRegex(color, r"^#[0-9a-fA-F]{6}$")
+            red, green, blue = bytes.fromhex(color[1:])
+            self.assertEqual(red, green)
+            self.assertEqual(red, blue)
+            level = red / 255
+            return level / 12.92 if level <= 0.04045 else ((level + 0.055) / 1.055) ** 2.4
+
+        for folder in (ROOT, SOURCE_ROOT):
+            with self.subTest(package=folder.name):
+                css = (folder / "theme.css").read_text(encoding="utf-8")
+                rules = tinycss2.parse_stylesheet(css, skip_comments=True, skip_whitespace=True)
+                palette = {
+                    item.name: tinycss2.serialize(item.value).strip()
+                    for rule in rules
+                    if rule.type == "qualified-rule"
+                    and tinycss2.serialize(rule.prelude).strip() == "body.theme-light"
+                    for item in tinycss2.parse_declaration_list(rule.content)
+                    if item.type == "declaration"
+                }
+                icon = luminance(palette["--icon-color"])
+                for surface in ("--background-primary", "--background-secondary"):
+                    background = luminance(palette[surface])
+                    self.assertGreaterEqual((background + 0.05) / (icon + 0.05), 3, surface)
+
     def setUp(self):
         self.matcher = cssselect2.Matcher()
         css = (SOURCE_ROOT / "theme.css").read_text(encoding="utf-8")
